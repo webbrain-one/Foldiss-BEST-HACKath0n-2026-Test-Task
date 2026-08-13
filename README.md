@@ -1,3 +1,5 @@
+
+
 # Foldiss UAV — Flight Log Analysis Platform
 
 Automated analysis platform for ArduPilot UAV flight logs. Upload a `.BIN` file, get parsed telemetry, 3D trajectory visualization, real map view, and AI-generated flight conclusions.
@@ -200,7 +202,7 @@ Rebuild variants: `make up-parser-build`, `make up-ai-build`, `make up-frontend-
 | `ODOO_DB` | `postgres` | Odoo database name |
 | `ODOO_USER` | `admin` | Odoo admin username |
 | `ODOO_PASSWORD` | `admin` | Odoo admin password |
-| `VITE_ODOO_EXTERNAL_URL` | `http://localhost:5433` | Public Odoo URL (for frontend links) |
+| `VITE_ODOO_URL` | `http://localhost:5433` | Public Odoo URL (for frontend links) |
 | `HF_TOKEN` | — | HuggingFace token (for model download) |
 | `NGINX_PORT` | `5433` | Nginx proxy port for Odoo |
 
